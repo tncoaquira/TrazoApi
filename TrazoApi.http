@@ -1,0 +1,6 @@
+@TrazoApi_HostAddress = http://localhost:5111
+
+GET {{TrazoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
